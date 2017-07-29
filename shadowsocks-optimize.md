@@ -245,5 +245,4 @@ iptables -I INPUT -p udp --dport 443 -j ACCEPT
 
 ***
 参考  
-https://www.zxc.so/shadowsocks-ladder.html  
-https://teddysun.com/339.html  
+https://www.nanqinlang.com
